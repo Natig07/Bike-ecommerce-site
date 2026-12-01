@@ -432,11 +432,11 @@ function Checkout() {
                                 <Flex className='kart-div' align='center' gap={'0.4rem'}>
                                     <Tooltip title='Visa' mouseEnterDelay={1}
                                         color='geekblue'>
-                                        <img width='40px' src="./src/assets/images/logos/visa.svg" alt="" />
+                                        <img width='40px' src="/images/logos/visa.svg" alt="" />
                                     </Tooltip>
                                     <Tooltip title='Mastercard' mouseEnterDelay={1}
                                         color='geekblue'>
-                                        <img width='40px' src="./src/assets/images/logos/mastercard.svg" alt="" />
+                                        <img width='40px' src="/images/logos/mastercard.svg" alt="" />
                                     </Tooltip>
                                 </Flex>
                             </Flex>
@@ -522,7 +522,7 @@ function Checkout() {
             </div>
 
             <div className='money-back-div'>
-                <img src="./src/assets/images/money-back.png" alt="moneyback image" />
+                <img src="/images/money-back.png" alt="moneyback image" />
                 <div className="money-back-info">
                     <h3>100% Money back guarantee!</h3>
                     <small>Your satisfaction is our priority. If you're not happy, we offer a hassle-free, 100% money-back guarantee. We value your feedback!</small>

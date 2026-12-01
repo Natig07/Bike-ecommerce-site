@@ -41,32 +41,32 @@ function WhyWe({ showmodal }) {
             <div className="logo-slide">
                 <div className="logo-slide-inner">
                     <div>
-                        <img src="./src/assets/images/logos/BMC.png" alt="BMC logo" />
+                        <img src="/images/logos/BMC.png" alt="BMC logo" />
                     </div>
                     <div>
-                        <img src="./src/assets/images/logos/cannondale.png" alt="cannondale logo" />
+                        <img src="/images/logos/cannondale.png" alt="cannondale logo" />
                     </div>
                     <div>
-                        <img src="./src/assets/images/logos/haro.png" alt="haro logo" />
+                        <img src="/images/logos/haro.png" alt="haro logo" />
                     </div>
                     <div>
-                        <img src="./src/assets/images/logos/cinelli.png" alt="cinelli logo" />
+                        <img src="/images/logos/cinelli.png" alt="cinelli logo" />
                     </div>
                     <div>
-                        <img src="./src/assets/images/logos/bombtrack.png" alt="bombtrack logo" />
+                        <img src="/images/logos/bombtrack.png" alt="bombtrack logo" />
                     </div>
                     <div>
-                        <img src="./src/assets/images/logos/cube.png" alt="cube logo" />
+                        <img src="/images/logos/cube.png" alt="cube logo" />
                     </div>
                     <div>
-                        <img src="./src/assets/images/logos/gocycle.png" alt="gocycle logo" />
+                        <img src="/images/logos/gocycle.png" alt="gocycle logo" />
                     </div>
 
                     <div>
-                        <img src="./src/assets/images/logos/kellys.png" alt="kellys logo" />
+                        <img src="/images/logos/kellys.png" alt="kellys logo" />
                     </div>
                     <div>
-                        <img src="./src/assets/images/logos/S-works.png" alt="S-works logo" />
+                        <img src="/images/logos/S-works.png" alt="S-works logo" />
                     </div>
 
                 </div>

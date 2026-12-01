@@ -73,7 +73,7 @@
 				rgba(0, 0, 0, 0.224),
 				rgba(0, 0, 0, 0.447)
 			),
-			url("./src/assets/images/bg-4.jpg");
+			url("/images/bg-4.jpg");
 		background-size: cover;
 		color: white;
 		h2 {
@@ -211,7 +211,7 @@ body.dark-mode {
 					rgba(0, 0, 0, 0.224),
 					rgba(0, 0, 0, 0.653)
 				),
-				url("./src/assets/images/bg-4.jpg");
+				url("/images/bg-4.jpg");
 
 			h2 {
 				font-size: 2.5rem;

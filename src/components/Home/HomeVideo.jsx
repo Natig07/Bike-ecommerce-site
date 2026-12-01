@@ -33,7 +33,7 @@ function HomeVideo() {
                         type='primary' className='video-btn' icon={<FaRegPlayCircle className='playcircle' />} iconPosition='start'>Play Video</Button>
                 </div>
                 <div className='video-div'>
-                    <video loading='lazy' ref={videoref} controls playsInline src="./src/assets/videos/bike-video.mp4" typeof='video/mp4'></video>
+                    <video loading='lazy' ref={videoref} controls playsInline src="/videos/bike-video.mp4" typeof='video/mp4'></video>
                 </div>
             </div>
 

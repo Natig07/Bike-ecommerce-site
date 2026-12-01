@@ -11,8 +11,8 @@ import { useEffect, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { loadThemeFromStorage } from './redux/slices/Themeslice'
 
-import logo_w from './assets/images/N-Bikes-logo.png'
-import logo_b from './assets/images/N-bikes-logo-b.png'
+const logo_w = '/images/N-Bikes-logo.png'
+const logo_b = '/images/N-bikes-logo-b.png'
 
 function App() {
   const [visible, setVisible] = useState(false);
@@ -28,64 +28,64 @@ function App() {
   }, [isDarkMode]);
   const catalogarr_b = [
     {
-      imgsrc: "./src/assets/images/menu imgs/list.svg",
+      imgsrc: "/images/menu imgs/list.svg",
       cap: 'All Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/mountain.svg",
+      imgsrc: "/images/menu imgs/mountain.svg",
       cap: 'Mountain Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/city.svg",
+      imgsrc: "/images/menu imgs/city.svg",
       cap: 'City Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/battery.svg",
+      imgsrc: "/images/menu imgs/battery.svg",
       cap: 'E-Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/foldable bike.png",
+      imgsrc: "/images/menu imgs/foldable bike.png",
       cap: 'Folding Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/k-bike.png",
+      imgsrc: "/images/menu imgs/k-bike.png",
       cap: 'Kids Bikes'
 
     }
   ]
   const catalogarr_w = [
     {
-      imgsrc: "./src/assets/images/menu imgs/white-color/list.png",
+      imgsrc: "/images/menu imgs/white-color/list.png",
       cap: 'All Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/white-color/mountain.png",
+      imgsrc: "/images/menu imgs/white-color/mountain.png",
       cap: 'Mountain Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/white-color/city.png",
+      imgsrc: "/images/menu imgs/white-color/city.png",
       cap: 'City Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/white-color/battery.png",
+      imgsrc: "/images/menu imgs/white-color/battery.png",
       cap: 'E-Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/white-color/foldable bike.png",
+      imgsrc: "/images/menu imgs/white-color/foldable bike.png",
       cap: 'Folding Bikes'
 
     },
     {
-      imgsrc: "./src/assets/images/menu imgs/white-color/k-bike.png",
+      imgsrc: "/images/menu imgs/white-color/k-bike.png",
       cap: 'Kids Bikes'
 
     }

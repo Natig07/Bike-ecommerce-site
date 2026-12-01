@@ -3,7 +3,7 @@
 			rgba(18, 18, 18, 0.231),
 			rgba(0, 0, 0, 0.795)
 		),
-		url("/src/assets/images/Interior_NCBS-min.jpg");
+		url("/images/Interior_NCBS-min.jpg");
 	background-position: center;
 	background-attachment: fixed;
 	background-size: cover;
@@ -157,7 +157,7 @@
 }
 .new-arrivals {
 	background-image: linear-gradient(rgba(0, 0, 0, 0.534), rgba(0, 0, 0, 0.082)),
-		url("./src/assets/images/new-added-bg.jpg");
+		url("/images/new-added-bg.jpg");
 	background-size: cover;
 	background-attachment: fixed;
 	padding: 30px 0;
@@ -252,7 +252,7 @@ body.dark-mode {
 				rgba(18, 18, 18, 0.422),
 				rgba(0, 0, 0, 0.872)
 			),
-			url("/src/assets/images/Interior_NCBS-min.jpg");
+			url("/images/Interior_NCBS-min.jpg");
 		background-position: center;
 		background-attachment: fixed;
 		background-size: cover;
@@ -409,7 +409,7 @@ body.dark-mode {
 				rgba(0, 0, 0, 0.653),
 				rgba(0, 0, 0, 0.285)
 			),
-			url("./src/assets/images/new-added-bg.jpg");
+			url("/images/new-added-bg.jpg");
 		background-size: cover;
 		background-attachment: fixed;
 		padding: 30px 0;
@@ -566,7 +566,7 @@ body.dark-mode {
 				rgba(0, 0, 0, 0.534),
 				rgba(0, 0, 0, 0.082)
 			),
-			url("./src/assets/images/new-added-bg.jpg");
+			url("/images/new-added-bg.jpg");
 		background-size: cover;
 		background-attachment: fixed;
 		padding: 25px 0;

@@ -172,7 +172,7 @@ function Shop({ catalog }) {
                 </ul>
                 <div className='catalog-wheel' onClick={() => setCatalogOpen(!catalogopen)}>
                     <p>Catalog</p>
-                    <img loading='lazy' src="./src/assets/images/wheel-icon.png" alt="Wheel catalog" />
+                    <img loading='lazy' src="/images/wheel-icon.png" alt="Wheel catalog" />
                 </div>
 
                 <div className={`left-catalog ${catalogopen ? 'open' : ''}`}>

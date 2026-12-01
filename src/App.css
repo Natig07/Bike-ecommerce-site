@@ -1715,7 +1715,7 @@ body.dark-mode .close-btn:hover {
   color: #d13913;
 }
 body.dark-mode .ant-modal-content {
-  background-image: url("./src/assets/images/form-bg-b.png");
+  background-image: url("/images/form-bg-b.png");
   background-position: center;
   background-size: cover;
 }
@@ -1945,7 +1945,7 @@ body.dark-mode .ant-modal-content .ant-modal-body {
   }
 }
 .home-head {
-  background-image: linear-gradient(rgba(18, 18, 18, 0.231), rgba(0, 0, 0, 0.795)), url("/src/assets/images/Interior_NCBS-min.jpg");
+  background-image: linear-gradient(rgba(18, 18, 18, 0.231), rgba(0, 0, 0, 0.795)), url("/images/Interior_NCBS-min.jpg");
   background-position: center;
   background-attachment: fixed;
   background-size: cover;
@@ -2096,7 +2096,7 @@ body.dark-mode .ant-modal-content .ant-modal-body {
 }
 
 .new-arrivals {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.534), rgba(0, 0, 0, 0.082)), url("./src/assets/images/new-added-bg.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.534), rgba(0, 0, 0, 0.082)), url("/images/new-added-bg.jpg");
   background-size: cover;
   background-attachment: fixed;
   padding: 30px 0;
@@ -2185,7 +2185,7 @@ body.dark-mode .ant-modal-content .ant-modal-body {
 }
 
 body.dark-mode .home-head {
-  background-image: linear-gradient(rgba(18, 18, 18, 0.422), rgba(0, 0, 0, 0.872)), url("/src/assets/images/Interior_NCBS-min.jpg");
+  background-image: linear-gradient(rgba(18, 18, 18, 0.422), rgba(0, 0, 0, 0.872)), url("/images/Interior_NCBS-min.jpg");
   background-position: center;
   background-attachment: fixed;
   background-size: cover;
@@ -2335,7 +2335,7 @@ body.dark-mode .home-head .slider-div .info .colors .blue-btn {
   background-color: blue;
 }
 body.dark-mode .new-arrivals {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.653), rgba(0, 0, 0, 0.285)), url("./src/assets/images/new-added-bg.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.653), rgba(0, 0, 0, 0.285)), url("/images/new-added-bg.jpg");
   background-size: cover;
   background-attachment: fixed;
   padding: 30px 0;
@@ -2479,7 +2479,7 @@ body.dark-mode .new-arrivals .new-arrival-list .arrival .arrival-info .detail-bt
     cursor: pointer;
   }
   .new-arrivals {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.534), rgba(0, 0, 0, 0.082)), url("./src/assets/images/new-added-bg.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.534), rgba(0, 0, 0, 0.082)), url("/images/new-added-bg.jpg");
     background-size: cover;
     background-attachment: fixed;
     padding: 25px 0;
@@ -3141,7 +3141,7 @@ body.dark-mode .new-arrivals .new-arrival-list .arrival .arrival-info .detail-bt
 .infos-section-1 {
   height: 500px;
   background-color: black;
-  background-image: url("./src/assets/images/products/Mountain-velo.jpg");
+  background-image: url("/images/products/Mountain-velo.jpg");
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: contain;
@@ -3234,7 +3234,7 @@ body.dark-mode .new-arrivals .new-arrival-list .arrival .arrival-info .detail-bt
 .infos-section-2 {
   height: 500px;
   background-color: black;
-  background-image: url("./src/assets/images/products/City-velo.jpg");
+  background-image: url("/images/products/City-velo.jpg");
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: contain;
@@ -3332,7 +3332,7 @@ body.dark-mode .new-arrivals .new-arrival-list .arrival .arrival-info .detail-bt
 .infos-section-3 .left-bg {
   height: 100%;
   width: 28%;
-  background-image: url("./src/assets/images/products/electric-velo.jpg");
+  background-image: url("/images/products/electric-velo.jpg");
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: contain;
@@ -3417,7 +3417,7 @@ body.dark-mode .new-arrivals .new-arrival-list .arrival .arrival-info .detail-bt
 .infos-section-3 .right-bg {
   height: 100%;
   width: 32%;
-  background-image: url("./src/assets/images/products/folding-velo.jpg");
+  background-image: url("/images/products/folding-velo.jpg");
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: contain;
@@ -3442,7 +3442,7 @@ body.dark-mode .info-pass {
 body.dark-mode .infos-section-1 {
   height: 500px;
   background-color: black;
-  background-image: url("./src/assets/images/products/Mountain-velo.jpg");
+  background-image: url("/images/products/Mountain-velo.jpg");
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: contain;
@@ -3571,7 +3571,7 @@ body.dark-mode .infos-section-2 .info-text .info-icons .icon-div p {
   color: white;
 }
 body.dark-mode .infos-section-3 .left-bg {
-  background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.105), rgba(0, 0, 0, 0.594)), url("./src/assets/images/products/electric-velo.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.105), rgba(0, 0, 0, 0.594)), url("/images/products/electric-velo.jpg");
   background-attachment: fixed;
   background-size: contain;
   background-position: -30% 80%;
@@ -3595,7 +3595,7 @@ body.dark-mode .infos-section-3 .info-text .info-icons .icon-div p {
   color: white;
 }
 body.dark-mode .infos-section-3 .right-bg {
-  background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.105), rgba(0, 0, 0, 0.594)), url("./src/assets/images/products/folding-velo.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.105), rgba(0, 0, 0, 0.594)), url("/images/products/folding-velo.jpg");
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: contain;
@@ -4641,7 +4641,7 @@ body.dark-mode .decision-video .decision-video-info .video-btn:focus {
 .subs-info {
   padding: 40px 50px;
   text-align: center;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.119), rgba(0, 0, 0, 0.333), rgba(0, 0, 0, 0.646)), url("/src//assets/images/bikes-shop.jpeg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.119), rgba(0, 0, 0, 0.333), rgba(0, 0, 0, 0.646)), url("/images/bikes-shop.jpeg");
   background-size: cover;
   background-position: 30% -30%;
   background-attachment: fixed;
@@ -4782,7 +4782,7 @@ body.dark-mode .decision-video .decision-video-info .video-btn:focus {
 }
 
 body.dark-mode .subs-info {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.119), rgba(0, 0, 0, 0.333), rgba(0, 0, 0, 0.781)), url("/src//assets/images/bikes-shop.jpeg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.119), rgba(0, 0, 0, 0.333), rgba(0, 0, 0, 0.781)), url("/images/bikes-shop.jpeg");
 }
 body.dark-mode .subs-info .subs-info-div h1 {
   background-color: #1d4a1e;
@@ -6988,7 +6988,7 @@ body.dark-mode .shop-container .pagination .ant-pagination-disabled .ant-paginat
 }
 .about-container .about-head {
   padding: 60px 20px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.208), rgba(0, 0, 0, 0.678), rgba(0, 0, 0, 0.881)), url("./src/assets/images/about-head.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.208), rgba(0, 0, 0, 0.678), rgba(0, 0, 0, 0.881)), url("/images/about-head.jpg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -7015,7 +7015,7 @@ body.dark-mode .shop-container .pagination .ant-pagination-disabled .ant-paginat
 }
 
 body.dark-mode .about-container .about-head {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.208), rgba(0, 0, 0, 0.74), rgba(0, 0, 0, 0.947)), url("./src/assets/images/about-head.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.208), rgba(0, 0, 0, 0.74), rgba(0, 0, 0, 0.947)), url("/images/about-head.jpg");
 }
 body.dark-mode .about-container .about-head .about-head-text {
   width: 80%;
@@ -7161,7 +7161,7 @@ body.dark-mode .about-container .about-head .about-head-text p {
 .about-container .main .value-us .value-info {
   padding: 5% 8%;
   width: 55%;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.087), rgba(0, 0, 0, 0.516), rgba(0, 0, 0, 0.733)), url("./src/assets/images/bg-2.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.087), rgba(0, 0, 0, 0.516), rgba(0, 0, 0, 0.733)), url("/images/bg-2.jpg");
   background-size: cover;
   background-attachment: fixed;
 }
@@ -7345,7 +7345,7 @@ body.dark-mode .about-container .about-head .about-head-text p {
   width: 60%;
   padding: 25px;
   border-radius: 24px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.139), rgba(117, 117, 117, 0.491), rgba(0, 0, 0, 0.726)), url("./src/assets/images/bg-3.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.139), rgba(117, 117, 117, 0.491), rgba(0, 0, 0, 0.726)), url("/images/bg-3.jpg");
   background-attachment: fixed;
   background-size: contain;
   background-repeat: no-repeat;
@@ -7366,7 +7366,7 @@ body.dark-mode .about-container .about-head .about-head-text p {
 body.dark-mode .about-container .main .value-us .value-info {
   padding: 5% 8%;
   width: 55%;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.087), rgba(0, 0, 0, 0.671), rgba(0, 0, 0, 0.9)), url("./src/assets/images/bg-2.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.087), rgba(0, 0, 0, 0.671), rgba(0, 0, 0, 0.9)), url("/images/bg-2.jpg");
 }
 body.dark-mode .about-container .main .value-us .value-info h2 {
   padding: 10px;
@@ -7517,7 +7517,7 @@ body.dark-mode .about-container .main .comitment .right-com {
   width: 60%;
   padding: 25px;
   border-radius: 24px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.139), rgba(23, 23, 23, 0.482), rgba(0, 0, 0, 0.847)), url("./src/assets/images/bg-3.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.139), rgba(23, 23, 23, 0.482), rgba(0, 0, 0, 0.847)), url("/images/bg-3.jpg");
   background-attachment: fixed;
   background-size: contain;
   background-repeat: no-repeat;
@@ -8291,7 +8291,7 @@ body.dark-mode .about-container .main .comitment .right-com p {
   padding: 80px 30px;
   padding-top: 90px;
   text-align: center;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.253), rgba(0, 0, 0, 0.358), rgba(0, 0, 0, 0.698)), url("./src/assets/images/bg-5.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.253), rgba(0, 0, 0, 0.358), rgba(0, 0, 0, 0.698)), url("/images/bg-5.jpg");
   background-position: right;
   background-repeat: no-repeat;
   background-color: black;
@@ -8319,7 +8319,7 @@ body.dark-mode .contact-container .contact-head {
   padding: 80px 30px;
   padding-top: 90px;
   text-align: center;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.253), rgba(0, 0, 0, 0.568), rgba(0, 0, 0, 0.845)), url("./src/assets/images/bg-5.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.253), rgba(0, 0, 0, 0.568), rgba(0, 0, 0, 0.845)), url("/images/bg-5.jpg");
 }
 body.dark-mode .contact-container .contact-head h1 {
   font-size: 4rem;
@@ -8509,7 +8509,7 @@ body.dark-mode .contact-container .contact-head p {
   width: 45%;
   padding: 40px;
   border-radius: 20px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.224), rgba(0, 0, 0, 0.447)), url("./src/assets/images/bg-4.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.224), rgba(0, 0, 0, 0.447)), url("/images/bg-4.jpg");
   background-size: cover;
   color: white;
 }
@@ -8632,7 +8632,7 @@ body.dark-mode .contact-main .get-touch button:active {
   background-color: green;
 }
 body.dark-mode .contact-main .details {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.224), rgba(0, 0, 0, 0.653)), url("./src/assets/images/bg-4.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.224), rgba(0, 0, 0, 0.653)), url("/images/bg-4.jpg");
 }
 body.dark-mode .contact-main .details h2 {
   font-size: 2.5rem;

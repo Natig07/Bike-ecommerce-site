@@ -12,7 +12,7 @@ import ToTop from '../ToTop';
 import { Light } from 'three';
 
 //for prevent rendering issues
-useGLTF.preload('./src/assets/3dmodel/bicycle.glb');
+useGLTF.preload('/3dmodel/bicycle.glb');
 
 function About({ isdark }) {
 
@@ -41,7 +41,7 @@ function About({ isdark }) {
     ]
 
     // 3d Model import
-    const bicycle = useGLTF('./src/assets/3dmodel/bicycle.glb', true);
+    const bicycle = useGLTF('/3dmodel/bicycle.glb', true);
 
     //positon change handling for scroll animation
     const [canvasPosition, setCanvasPosition] = useState(0);

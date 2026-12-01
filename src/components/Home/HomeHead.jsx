@@ -1,9 +1,9 @@
 import React, { useState } from 'react'
 import { Button, Carousel, Flex } from 'antd'
-import velo1 from '../../assets/images/products/velo1.png'
-import velo1g from '../../assets/images/products/velo2.png'
-import velo1bl from '../../assets/images/products/velo3.png'
-import kids_velo from '../../assets/images/products/kids-velo.png'
+const velo1 = '/images/products/velo1.png'
+const velo1g = '/images/products/velo2.png'
+const velo1bl = '/images/products/velo3.png'
+const kids_velo = '/images/products/kids-velo.png'
 import { Link } from 'react-router-dom'
 import { useDispatch } from 'react-redux'
 import { selectproduct } from '../../redux/slices/Productslice'
@@ -63,7 +63,7 @@ function HomeHead() {
             id: '4a909314-4a0b-4eda-9402-a0778850ae37',
         },
         {
-            img: './src/assets/images/products/haro-e1.png',
+            img: '/images/products/haro-e1.png',
             model: '2021-HARO-Johny-5-Black-Edition-20.5',
             color: 'black',
             old_price: '1277',
@@ -164,7 +164,7 @@ function HomeHead() {
                 <h1>New Added Bikes!</h1>
                 <div className='new-arrival-list'>
                     <div className='arrival'>
-                        <img src="./src/assets/images/products/e-bike-8.jpg" alt=" new e-bike image" />
+                        <img src="/images/products/e-bike-8.jpg" alt=" new e-bike image" />
                         <div className="arrival-info">
                             <small>Electric bikes</small>
                             <h3>Cannondale TESORO NEO Carbon 1 - Electric City Bike - 2024 - stealth grey</h3>
@@ -176,7 +176,7 @@ function HomeHead() {
                         </div>
                     </div>
                     <div className='arrival'>
-                        <img src="./src/assets/images/products/city-6.jpg" alt=" new city bike image" />
+                        <img src="/images/products/city-6.jpg" alt=" new city bike image" />
                         <div className="arrival-info">
                             <small>City bikes</small>
                             <h3>Bombtrack OUTLAW - 27.5" Urban Bike - 2024 - matt black</h3>
@@ -189,7 +189,7 @@ function HomeHead() {
                         </div>
                     </div>
                     <div className='arrival'>
-                        <img src="./src/assets/images/products/mountain-4.jpg" alt="new mountain bike image" />
+                        <img src="/images/products/mountain-4.jpg" alt="new mountain bike image" />
                         <div className="arrival-info">
                             <small>Mountain bikes</small>
                             <h3>Specialized EPIC 8 EXPERT - 29" Carbon Mountainbike - 2024 - satin / redsky</h3>

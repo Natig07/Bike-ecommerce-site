@@ -2,7 +2,7 @@ import React from 'react'
 import { LuFrame, LuPackageOpen } from "react-icons/lu";
 import { GiSpring, GiCartwheel } from "react-icons/gi";
 import { RxColorWheel } from "react-icons/rx";
-import saddle from '../../assets/images/saddle.png'
+const saddle = '/images/saddle.png'
 import { IoIosSpeedometer } from "react-icons/io";
 import { GrPerformance } from "react-icons/gr";
 

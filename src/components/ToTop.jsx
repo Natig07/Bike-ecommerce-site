@@ -1,7 +1,7 @@
 import { Tooltip } from 'antd';
 import React, { useEffect } from 'react'
-import arrow_b from '../assets/images/up-arrow.png'
-import arrow_w from '../assets/images/up-arrow-w.png'
+const arrow_b = '/images/up-arrow.png'
+const arrow_w = '/images/up-arrow-w.png'
 
 
 

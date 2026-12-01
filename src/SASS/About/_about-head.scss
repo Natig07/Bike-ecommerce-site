@@ -7,7 +7,7 @@
 				rgba(0, 0, 0, 0.678),
 				rgba(0, 0, 0, 0.881)
 			),
-			url("./src/assets/images/about-head.jpg");
+			url("/images/about-head.jpg");
 		background-size: cover;
 		background-position: center;
 		background-attachment: fixed;
@@ -43,7 +43,7 @@ body.dark-mode {
 					rgba(0, 0, 0, 0.74),
 					rgba(0, 0, 0, 0.947)
 				),
-				url("./src/assets/images/about-head.jpg");
+				url("/images/about-head.jpg");
 
 			.about-head-text {
 				width: 80%;

@@ -13,7 +13,7 @@
 	height: 500px;
 	// margin-top: 30px;
 	background-color: black;
-	background-image: url("./src/assets/images/products/Mountain-velo.jpg");
+	background-image: url("/images/products/Mountain-velo.jpg");
 	background-attachment: fixed;
 	background-repeat: no-repeat;
 	background-size: contain;
@@ -114,7 +114,7 @@
 .infos-section-2 {
 	height: 500px;
 	background-color: black;
-	background-image: url("./src/assets/images/products/City-velo.jpg");
+	background-image: url("/images/products/City-velo.jpg");
 	background-attachment: fixed;
 	background-repeat: no-repeat;
 	background-size: contain;
@@ -220,7 +220,7 @@
 	.left-bg {
 		height: 100%;
 		width: 28%;
-		background-image: url("./src/assets/images/products/electric-velo.jpg");
+		background-image: url("/images/products/electric-velo.jpg");
 		background-attachment: fixed;
 		background-repeat: no-repeat;
 		background-size: contain;
@@ -306,7 +306,7 @@
 	.right-bg {
 		height: 100%;
 		width: 32%;
-		background-image: url("./src/assets/images/products/folding-velo.jpg");
+		background-image: url("/images/products/folding-velo.jpg");
 		background-attachment: fixed;
 		background-repeat: no-repeat;
 		background-size: contain;
@@ -338,7 +338,7 @@ body.dark-mode {
 		height: 500px;
 		// margin-top: 30px;
 		background-color: black;
-		background-image: url("./src/assets/images/products/Mountain-velo.jpg");
+		background-image: url("/images/products/Mountain-velo.jpg");
 		background-attachment: fixed;
 		background-repeat: no-repeat;
 		background-size: contain;
@@ -496,7 +496,7 @@ body.dark-mode {
 					rgba(0, 0, 0, 0.105),
 					rgba(0, 0, 0, 0.594)
 				),
-				url("./src/assets/images/products/electric-velo.jpg");
+				url("/images/products/electric-velo.jpg");
 			background-attachment: fixed;
 			background-size: contain;
 			background-position: -30% 80%;
@@ -532,7 +532,7 @@ body.dark-mode {
 					rgba(0, 0, 0, 0.105),
 					rgba(0, 0, 0, 0.594)
 				),
-				url("./src/assets/images/products/folding-velo.jpg");
+				url("/images/products/folding-velo.jpg");
 			background-attachment: fixed;
 			background-repeat: no-repeat;
 			background-size: contain;
